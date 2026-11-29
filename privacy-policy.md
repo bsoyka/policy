@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: November 26, 2026_
+_Last updated: November 28, 2026_
 
 I'm Ben Soyka, an individual in Minneapolis, Minnesota. This policy explains
 what personal information I collect, why, who else handles it, how long I keep
@@ -103,6 +103,14 @@ If you book a meeting, photo session, or notary appointment through
 pick, and anything you enter in the booking form, and adds the appointment to my
 calendar.
 
+My booking pages also load PostHog so I can see how they're used. It records the
+booking pages you view, where you click, the page that referred you, your
+browser and device type, and your approximate location derived from your IP
+address. Unlike on my own sites, PostHog here stores a cookie and similar data
+in your browser so it can recognize a returning visitor, and it doesn't check
+for a "Do Not Track" signal. I keep this data separate from the analytics for my
+own sites.
+
 ## Children's Information
 
 My sites aren't directed at children, and I don't knowingly collect personal
@@ -148,7 +156,7 @@ what they need for their role.
 | Google              | Hosts my Gmail account, my calendar, and some of my documents                                                     |
 | Obsidian            | Syncs my personal notes between my devices, end-to-end encrypted so Obsidian can't read them                      |
 | Pixieset            | Hosts soyka.photos, its contact form, my email list, and client galleries; sends invoices                         |
-| PostHog             | Provides website analytics                                                                                        |
+| PostHog             | Provides analytics for my sites and booking pages                                                                 |
 | Stripe              | Processes card payments and sends payment receipts                                                                |
 | Wispr Flow          | Transcribes my dictation and my notes from meetings                                                               |
 
@@ -170,8 +178,8 @@ for targeted advertising.
 
 ## How Long I Keep It
 
-- **Website analytics:** kept by PostHog under my account's data retention
-  settings, then deleted
+- **Website and booking page analytics:** kept by PostHog under my account's
+  data retention settings, then deleted
 - **Messages and notes:** kept as long as they're useful to me, unless you ask
   me to delete them
 - **Email list:** until you unsubscribe
@@ -203,7 +211,9 @@ Email me at the address below and I'll respond within 30 days. I may need to
 confirm your identity before acting on a request.
 
 To opt out of analytics on my sites, turn on "Do Not Track" in your browser, or
-use a content blocker.
+use a content blocker. On my Cal.com booking pages, "Do Not Track" has no
+effect, so use a content blocker there. You can also clear your browser's
+cookies and site data for cal.com at any time.
 
 ## Changes to This Policy
 
