@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: December 16, 2026_
+_Last updated: December 17, 2026_
 
 I'm Ben Soyka, an individual in Minneapolis, Minnesota. This policy explains
 what personal information I collect, why, who else handles it, how long I keep
@@ -38,10 +38,12 @@ homepage loads from Unsplash are described below.
   [PostHog](https://posthog.com) in cookieless mode to understand how the sites
   are used. It records pages you view, where you click and scroll, the page that
   referred you, your browser and device type, how quickly pages load, and your
-  approximate location derived from your IP address. It doesn't store anything
-  in your browser; instead, PostHog counts unique visitors with a hash
-  calculated on its servers. If your browser sends a "Do Not Track" signal, no
-  analytics are collected at all.
+  approximate location derived from your IP address. On soyka.photos, it also
+  records things like which prices you check, which photos you open, and whether
+  you start or send a form, but not what you type. It doesn't store anything in
+  your browser; instead, PostHog counts unique visitors with a hash calculated
+  on its servers. If your browser sends a "Do Not Track" signal, no analytics
+  are collected at all.
 - **Hosting and security logs.** My domains use Cloudflare, and most of my sites
   run through its network, which processes your IP address and request details
   to deliver pages, block abuse, and give me aggregate traffic statistics. Some
@@ -59,11 +61,24 @@ homepage loads from Unsplash are described below.
   which records each click's time, referring page, browser and device type, and
   approximate location derived from your IP address, so I can see how often a
   link is used.
-- **soyka.photos.** My photography site is hosted by Pixieset, which also
-  collects visitor information under its own privacy policy. If you use its
-  contact form, your name, email address, and message are sent to me by email.
-  If you choose to join my email list there, Pixieset stores your email address
-  so I can send you occasional updates; every email has an unsubscribe link.
+- **Forms on soyka.photos.** If you use the contact form, your name, email
+  address, message, and any session details you add are sent to me by email
+  through Cloudflare. Cloudflare's spam check,
+  [Turnstile](https://www.cloudflare.com/products/turnstile/), loads when you
+  start filling out a form. It looks at things like your IP address and browser
+  to tell whether you're a person.
+- **Photography emails.** If you sign up for emails on soyka.photos, such as new
+  headshot dates, [EmailOctopus](https://emailoctopus.com) stores your email
+  address, what you asked to hear about, and when you joined. You won't get
+  anything else until you follow the link in a confirmation email. Every email
+  has a link to unsubscribe from all of my photography emails. EmailOctopus may
+  also record whether you open an email or follow its links. If you joined my
+  list before it moved to EmailOctopus, Pixieset may also have your email
+  address.
+- **Client galleries and headshot booking.** Pixieset hosts my client galleries
+  and headshot booking pages, and also collects visitor information under its
+  own privacy policy. If you book there, it collects your contact details, the
+  time you pick, and anything you enter in the booking form.
 - **Private tools.** The tools on `bensoyka.net` are for my own use. If I give
   you access to one, Cloudflare records the email address you sign in with and
   when you signed in.
@@ -151,21 +166,22 @@ These companies handle personal information on my behalf to provide the services
 listed here. Each has its own privacy and security terms, and I only give them
 what they need for their role.
 
-| Service provider    | What it does for me                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| addy.io             | Forwards email sent to my alias addresses                                                                         |
-| Amazon Web Services | Archives photography originals; hosts file sharing and parts of my sites; receives and sends some automated email |
-| Anthropic           | Provides Claude, an AI assistant I use to help with email, scheduling, notes, and documents                       |
-| Apple               | Hosts my email through iCloud Mail                                                                                |
-| Cal.com             | Schedules appointments                                                                                            |
-| Cloudflare          | Hosts my sites, manages domains, protects against abuse, and controls access to private tools                     |
-| Dub                 | Runs my short links                                                                                               |
-| Google              | Hosts my Gmail account, my calendar, and some of my documents                                                     |
-| Obsidian            | Syncs my personal notes between my devices, end-to-end encrypted so Obsidian can't read them                      |
-| Pixieset            | Hosts soyka.photos, its contact form, my email list, and client galleries; sends invoices                         |
-| PostHog             | Provides analytics for my sites and booking pages                                                                 |
-| Stripe              | Processes card payments and sends payment receipts                                                                |
-| Wispr Flow          | Transcribes my dictation and my notes from meetings                                                               |
+| Service provider    | What it does for me                                                                                                                    |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| addy.io             | Forwards email sent to my alias addresses                                                                                              |
+| Amazon Web Services | Archives photography originals; hosts file sharing and parts of my sites; receives and sends some automated email                      |
+| Anthropic           | Provides Claude, an AI assistant I use to help with email, scheduling, notes, and documents                                            |
+| Apple               | Hosts my email through iCloud Mail                                                                                                     |
+| Cal.com             | Schedules appointments                                                                                                                 |
+| Cloudflare          | Hosts my sites, manages domains, delivers contact form messages, protects against spam and abuse, and controls access to private tools |
+| Dub                 | Runs my short links                                                                                                                    |
+| EmailOctopus        | Stores my photography email list and sends emails to it                                                                                |
+| Google              | Hosts my Gmail account, my calendar, and some of my documents                                                                          |
+| Obsidian            | Syncs my personal notes between my devices, end-to-end encrypted so Obsidian can't read them                                           |
+| Pixieset            | Hosts client galleries and headshot booking; sends invoices; stores my earlier photography email list                                  |
+| PostHog             | Provides analytics for my sites and booking pages                                                                                      |
+| Stripe              | Processes card payments and sends payment receipts                                                                                     |
+| Wispr Flow          | Transcribes my dictation and my notes from meetings                                                                                    |
 
 Most of these providers are based in the United States, but not all of them are
 (Pixieset is in Canada, for example), and some (like Cloudflare) operate
