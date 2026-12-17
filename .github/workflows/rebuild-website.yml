@@ -1,0 +1,35 @@
+name: "Rebuild website"
+
+# bensoyka.com builds its policy pages from this repo
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.md"
+      - "!README.md"
+  workflow_dispatch:
+
+permissions: {}
+
+# If several pushes land close together, only the last one needs to rebuild
+concurrency:
+  group: rebuild-website
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    name: "Rebuild website"
+    runs-on: ubuntu-latest
+    steps:
+      # GitHub can serve the old files for about five minutes after a push
+      - name: Wait, then call the deploy hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.WEBSITE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "WEBSITE_DEPLOY_HOOK isn't set, so the website won't be rebuilt."
+            exit 0
+          fi
+          sleep 360
+          curl --fail --silent --show-error --output /dev/null --request POST "$DEPLOY_HOOK"
