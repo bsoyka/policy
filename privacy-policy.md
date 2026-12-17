@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: November 28, 2026_
+_Last updated: December 16, 2026_
 
 I'm Ben Soyka, an individual in Minneapolis, Minnesota. This policy explains
 what personal information I collect, why, who else handles it, how long I keep
@@ -11,12 +11,11 @@ actually do rather than everything I might conceivably do.
 
 This policy applies when you:
 
-- Visit any of my sites:
+- Visit any of these sites:
     - [bensoyka.com](https://bensoyka.com), my personal site, and its subdomains
     - [soyka.photos](https://soyka.photos), my photography site
     - `bensoyka.net`, which hosts private tools for my own use
     - [howlonghasthehubbeenunderconstruction.com](https://howlonghasthehubbeenunderconstruction.com)
-    - [lunarleisure.com](https://lunarleisure.com)
     - `bsoyka.me`, `bsoyka.link`, and `headshotguy.net`, which redirect or
       shorten links to my other sites and pages
 - Email or message me, including through the contact form on soyka.photos
@@ -28,7 +27,8 @@ This policy applies when you:
 It doesn't cover platforms I use but don't run, such as GitHub, Medium,
 Unsplash, Instagram, or the payment apps listed below. When you interact with me
 there, those platforms collect information under their own privacy policies, and
-choices you make on them don't change how I handle what I receive.
+choices you make on them don't change how I handle what I receive. The photos my
+homepage loads from Unsplash are described below.
 
 ## What I Collect
 
@@ -45,9 +45,19 @@ choices you make on them don't change how I handle what I receive.
 - **Hosting and security logs.** My domains use Cloudflare, and most of my sites
   run through its network, which processes your IP address and request details
   to deliver pages, block abuse, and give me aggregate traffic statistics. Some
-  features (like the "fun facts" on my homepage and files on
-  `share.bensoyka.com`) are served from Amazon Web Services, which may log your
-  IP address and request details.
+  content (like the photo of me, logos, stats, and "fun facts" on bensoyka.com,
+  and files on `share.bensoyka.com`) is served from Amazon Web Services, which
+  may log your IP address and request details.
+- **Fonts.** bensoyka.com and keys.bensoyka.com load their fonts from
+  [Bunny Fonts](https://fonts.bunny.net), a service of bunny.net. Your browser
+  requests them directly, so bunny.net receives your IP address and request
+  details. It says Bunny Fonts doesn't log or track visitors or use cookies.
+- **Photos from Unsplash.** My homepage shows photos I've published on
+  [Unsplash](https://unsplash.com). Your browser loads them directly from
+  Unsplash, even if "Do Not Track" is on, so Unsplash receives your IP address
+  and request details, such as your browser type and the site you're visiting.
+  It may count the photo view, and it handles what it receives under its own
+  [privacy policy](https://unsplash.com/privacy).
 - **Short links.** Links on `bsoyka.link` go through [Dub](https://dub.co),
   which records each click's time, referring page, browser and device type, and
   approximate location derived from your IP address, so I can see how often a
@@ -150,6 +160,7 @@ what they need for their role.
 | Amazon Web Services | Archives photography originals; hosts file sharing and parts of my sites; receives and sends some automated email |
 | Anthropic           | Provides Claude, an AI assistant I use to help with email, scheduling, notes, and documents                       |
 | Apple               | Hosts my email through iCloud Mail                                                                                |
+| bunny.net           | Provides the fonts on some of my sites                                                                            |
 | Cal.com             | Schedules appointments                                                                                            |
 | Cloudflare          | Hosts my sites, manages domains, protects against abuse, and controls access to private tools                     |
 | Dub                 | Runs my short links                                                                                               |
@@ -160,8 +171,12 @@ what they need for their role.
 | Stripe              | Processes card payments and sends payment receipts                                                                |
 | Wispr Flow          | Transcribes my dictation and my notes from meetings                                                               |
 
-These providers are based in the United States, but some (like Cloudflare)
-operate worldwide, so your information may be processed in other countries.
+Most of these providers are based in the United States, but not all of them are
+(bunny.net is in Slovenia, for example), and some (like Cloudflare) operate
+worldwide, so your information may be processed in other countries.
+
+Unsplash isn't in this table because it provides photos on my homepage under its
+own privacy policy, not on my behalf.
 
 ### Legal requirements
 
