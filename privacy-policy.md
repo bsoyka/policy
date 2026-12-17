@@ -45,13 +45,10 @@ homepage loads from Unsplash are described below.
 - **Hosting and security logs.** My domains use Cloudflare, and most of my sites
   run through its network, which processes your IP address and request details
   to deliver pages, block abuse, and give me aggregate traffic statistics. Some
-  content (like the photo of me, logos, stats, and "fun facts" on bensoyka.com,
-  and files on `share.bensoyka.com`) is served from Amazon Web Services, which
-  may log your IP address and request details.
-- **Fonts.** bensoyka.com and keys.bensoyka.com load their fonts from
-  [Bunny Fonts](https://fonts.bunny.net), a service of bunny.net. Your browser
-  requests them directly, so bunny.net receives your IP address and request
-  details. It says Bunny Fonts doesn't log or track visitors or use cookies.
+  content (like the photo of me, stats, and "fun facts" on bensoyka.com, the
+  logos and fonts on several of my sites, and files on `share.bensoyka.com`) is
+  served from Amazon Web Services, which may log your IP address and request
+  details.
 - **Photos from Unsplash.** My homepage shows photos I've published on
   [Unsplash](https://unsplash.com). Your browser loads them directly from
   Unsplash, even if "Do Not Track" is on, so Unsplash receives your IP address
@@ -160,7 +157,6 @@ what they need for their role.
 | Amazon Web Services | Archives photography originals; hosts file sharing and parts of my sites; receives and sends some automated email |
 | Anthropic           | Provides Claude, an AI assistant I use to help with email, scheduling, notes, and documents                       |
 | Apple               | Hosts my email through iCloud Mail                                                                                |
-| bunny.net           | Provides the fonts on some of my sites                                                                            |
 | Cal.com             | Schedules appointments                                                                                            |
 | Cloudflare          | Hosts my sites, manages domains, protects against abuse, and controls access to private tools                     |
 | Dub                 | Runs my short links                                                                                               |
@@ -172,7 +168,7 @@ what they need for their role.
 | Wispr Flow          | Transcribes my dictation and my notes from meetings                                                               |
 
 Most of these providers are based in the United States, but not all of them are
-(bunny.net is in Slovenia, for example), and some (like Cloudflare) operate
+(Pixieset is in Canada, for example), and some (like Cloudflare) operate
 worldwide, so your information may be processed in other countries.
 
 Unsplash isn't in this table because it provides photos on my homepage under its
